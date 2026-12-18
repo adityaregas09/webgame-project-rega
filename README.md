@@ -56,13 +56,13 @@ lalu hadapi dosen penguji **Prof. Damar** yang melempar tugas dadakan dan berkas
 ## Cara Menjalankan
 
 **Main online (GitHub Pages):** setelah Pages diaktifkan, game tersedia di
-`https://adityaregas09.github.io/mahesa-vs-dosen/`
+`https://adityaregas09.github.io/webgame-project-rega/`
 
 **Jalankan di komputer sendiri:**
 
 ```bash
-git clone https://github.com/adityaregas09/mahesa-vs-dosen.git
-cd mahesa-vs-dosen
+git clone https://github.com/adityaregas09/webgame-project-rega.git
+cd webgame-project-rega
 ```
 
 Lalu pilih salah satu:
@@ -98,7 +98,7 @@ Daftar kontrol lengkap ada di [dokumentasi](docs/DOKUMENTASI.md#3-kontrol).
 ## Struktur Proyek
 
 ```
-mahesa-vs-dosen/
+webgame-project-rega/
 ├── index.html
 ├── css/style.css
 ├── js/               # kode game (config, player, obstacle, boss, ui, main, dll.)

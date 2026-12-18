@@ -209,7 +209,7 @@ Langkah teknis yang diterapkan:
 ## 7. Struktur Proyek
 
 ```
-mahesa-vs-dosen/
+webgame-project-rega/
 |- index.html
 |- README.md
 |- css/style.css
