@@ -1,54 +1,54 @@
-# Kredit dan Lisensi Aset
+# Credits and Asset Licenses
 
-Lisensi MIT pada repositori ini hanya mencakup **kode program**. Aset di folder `assets/` mengikuti lisensi
-masing-masing sumber. Tabel di bawah memuat daftar aset yang dipakai.
+The MIT license in this repository covers **source code only**. Assets in the `assets/` folder remain under the
+licenses of their respective sources. The tables below list the assets used.
 
-> **Catatan pengembang:** kolom bertanda `ISI` perlu dilengkapi dengan judul asli, pembuat, tautan, dan lisensi
-> dari halaman sumber (misalnya OpenGameArt) sebelum repositori dipublikasikan. Aset berlisensi CC-BY wajib
-> mencantumkan nama pembuat.
+> **Author's note:** cells marked `FILL IN` must be completed with the original title, creator, link, and license
+> from the source page (for example, OpenGameArt) before the repository is published. Assets under CC-BY require
+> crediting the creator.
 
 ## Font
 
-| Aset | Pembuat | Lisensi | Sumber |
+| Asset | Creator | License | Source |
 |---|---|---|---|
 | `assets/fonts/PressStart2P.woff2` | CodeMan38 | SIL Open Font License 1.1 | https://fonts.google.com/specimen/Press+Start+2P |
 
 ## Audio
 
-| Berkas | Judul asli | Pembuat | Lisensi | Tautan sumber |
+| File | Original title | Creator | License | Source link |
 |---|---|---|---|---|
-| `assets/audio/bgm_boss.mp3` | ISI | ISI | ISI | ISI |
-| `assets/audio/bgm_home.mp3` | ISI | ISI | ISI | ISI |
-| `assets/audio/bgm_normal.mp3` | ISI | ISI | ISI | ISI |
-| `assets/audio/sfx_boss_hit.wav` | ISI | ISI | ISI | ISI |
-| `assets/audio/sfx_catch.wav` | ISI | ISI | ISI | ISI |
-| `assets/audio/sfx_click.wav` | ISI | ISI | ISI | ISI |
-| `assets/audio/sfx_coin.wav` | ISI | ISI | ISI | ISI |
-| `assets/audio/sfx_double_jump.wav` | ISI | ISI | ISI | ISI |
-| `assets/audio/sfx_graduate.wav` | ISI | ISI | ISI | ISI |
-| `assets/audio/sfx_hit.wav` | ISI | ISI | ISI | ISI |
-| `assets/audio/sfx_jump.wav` | ISI | ISI | ISI | ISI |
-| `assets/audio/sfx_land.wav` | ISI | ISI | ISI | ISI |
-| `assets/audio/sfx_lose.mp3` | ISI | ISI | ISI | ISI |
-| `assets/audio/sfx_plane_propeller.mp3` | ISI | ISI | ISI | ISI |
-| `assets/audio/sfx_powerup.wav` | ISI | ISI | ISI | ISI |
-| `assets/audio/sfx_shuttle_engine.wav` | ISI | ISI | ISI | ISI |
-| `assets/audio/sfx_slide.wav` | ISI | ISI | ISI | ISI |
-| `assets/audio/sfx_throw.wav` | ISI | ISI | ISI | ISI |
-| `assets/audio/sfx_warning.wav` | ISI | ISI | ISI | ISI |
+| `assets/audio/bgm_boss.mp3` | FILL IN | FILL IN | FILL IN | FILL IN |
+| `assets/audio/bgm_home.mp3` | FILL IN | FILL IN | FILL IN | FILL IN |
+| `assets/audio/bgm_normal.mp3` | FILL IN | FILL IN | FILL IN | FILL IN |
+| `assets/audio/sfx_boss_hit.wav` | FILL IN | FILL IN | FILL IN | FILL IN |
+| `assets/audio/sfx_catch.wav` | FILL IN | FILL IN | FILL IN | FILL IN |
+| `assets/audio/sfx_click.wav` | FILL IN | FILL IN | FILL IN | FILL IN |
+| `assets/audio/sfx_coin.wav` | FILL IN | FILL IN | FILL IN | FILL IN |
+| `assets/audio/sfx_double_jump.wav` | FILL IN | FILL IN | FILL IN | FILL IN |
+| `assets/audio/sfx_graduate.wav` | FILL IN | FILL IN | FILL IN | FILL IN |
+| `assets/audio/sfx_hit.wav` | FILL IN | FILL IN | FILL IN | FILL IN |
+| `assets/audio/sfx_jump.wav` | FILL IN | FILL IN | FILL IN | FILL IN |
+| `assets/audio/sfx_land.wav` | FILL IN | FILL IN | FILL IN | FILL IN |
+| `assets/audio/sfx_lose.mp3` | FILL IN | FILL IN | FILL IN | FILL IN |
+| `assets/audio/sfx_plane_propeller.mp3` | FILL IN | FILL IN | FILL IN | FILL IN |
+| `assets/audio/sfx_powerup.wav` | FILL IN | FILL IN | FILL IN | FILL IN |
+| `assets/audio/sfx_shuttle_engine.wav` | FILL IN | FILL IN | FILL IN | FILL IN |
+| `assets/audio/sfx_slide.wav` | FILL IN | FILL IN | FILL IN | FILL IN |
+| `assets/audio/sfx_throw.wav` | FILL IN | FILL IN | FILL IN | FILL IN |
+| `assets/audio/sfx_warning.wav` | FILL IN | FILL IN | FILL IN | FILL IN |
 
-## Gambar (sprite, latar, ikon, poster)
+## Images (sprites, backgrounds, icons, poster)
 
-Sebagian gambar dibuat dan diolah menggunakan AI generatif (Gemini / Nano Banana, Google Flow) oleh pengembang,
-dan sebagian lain bersumber dari OpenGameArt. Pisahkan di bawah ini mana yang dibuat sendiri/AI dan mana yang
-dari sumber luar.
+Some images were created and processed with generative AI (Gemini / Nano Banana, Google Flow) by the author, and
+others come from OpenGameArt. List below which images were self-made or AI-generated and which come from
+external sources.
 
-| Kelompok | Lokasi | Asal | Lisensi / Catatan |
+| Group | Location | Origin | License / Notes |
 |---|---|---|---|
-| Sprite karakter dan rintangan | `assets/sprites/` | ISI | ISI |
-| Latar dan poster | `assets/images/` | ISI | ISI |
+| Character and obstacle sprites | `assets/sprites/` | FILL IN | FILL IN |
+| Backgrounds and poster | `assets/images/` | FILL IN | FILL IN |
 
-## Catatan merek
+## Trademark Notice
 
-Nama, lambang, dan suasana Universitas Negeri Semarang (UNNES) dipakai sebagai tema belajar. Proyek ini tidak
-berafiliasi dengan dan tidak didukung secara resmi oleh UNNES.
+The name, emblem, and atmosphere of Universitas Negeri Semarang (UNNES) are used as a learning theme. This
+project is not affiliated with, and not officially endorsed by, UNNES.

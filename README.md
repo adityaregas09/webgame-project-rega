@@ -4,8 +4,7 @@
 
 **Campus Endless Runner — UNNES Edition**
 
-Game endless runner 2D semi-pixel berbasis HTML5 Canvas dan JavaScript murni, tanpa library dan tanpa framework.
-*A 2D pixel-art endless runner built with vanilla JavaScript and HTML5 Canvas.*
+A 2D semi-pixel endless runner built with vanilla JavaScript and HTML5 Canvas, with no libraries and no frameworks.
 
 ![HTML5](https://img.shields.io/badge/HTML5-Canvas-E34F26?logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=black)
@@ -13,122 +12,127 @@ Game endless runner 2D semi-pixel berbasis HTML5 Canvas dan JavaScript murni, ta
 ![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT%20(code)-blue)
 
-![Tampilan awal Mahesa VS Dosen](docs/screenshots/tampilan-awal.webp)
+![Mahesa VS Dosen title screen](docs/screenshots/tampilan-awal.webp)
 
 </div>
 
 ---
 
-## Tentang Game
+## About the Game
 
-Kamu mengendalikan mahasiswa UNNES yang berlari menuju gelar **Sarjana**. Hindari rintangan kampus, kumpulkan koin,
-lalu hadapi dosen penguji **Prof. Damar** yang melempar tugas dadakan dan berkas revisi.
+You control a UNNES (Universitas Negeri Semarang) student running toward a **Bachelor's degree**. Dodge campus
+obstacles, collect coins, and face the examiner lecturer **Prof. Damar**, who throws surprise assignments and
+revision folders at you.
 
-- **500 m = 1 semester**, dan **8 semester (4000 m) = lulus Sarjana**
-- 4 karakter yang bisa dimainkan, lengkap dengan animasi lari, lompat, slide, terluka, naik Shuttle, dan naik pesawat
-- Berjalan di browser desktop maupun HP, tanpa instalasi
+- **500 m = 1 semester**, and **8 semesters (4,000 m) = graduation**
+- 4 playable characters, each with run, jump, slide, hurt, shuttle, and airplane animations
+- Runs in desktop and mobile browsers with no installation
 
-## Fitur
+> The in-game text is in Indonesian, since the game is themed around an Indonesian university. All repository
+> documentation is in English.
 
-| Fitur | Keterangan |
+## Features
+
+| Feature | Description |
 |---|---|
-| Kontrol responsif | Lompat variabel, double jump, jump buffer, slide, dan fast fall |
-| Rintangan otomatis | Pola dibuat dari fisika lompat, jadi selalu mungkin dilewati |
-| Power-up | Helm (perisai), Kopi (magnet), Kunci (Shuttle UNNES), Pulpen Laser (auto-aim) |
-| Pesawat Eduwisata | Level terbang dengan 3 nyawa, awan petir, elang, dan drone penembak |
-| Boss Prof. Damar | Kesulitan naik tiap pertemuan, ada mekanik *counter attack* flashdisk |
-| Shop dan upgrade | Beli karakter dan tingkatkan durasi power-up (level 1-5) |
-| Tantangan harian | 3 tantangan per hari dengan *seeded random*, sama untuk semua pemain |
-| Statistik dan simpanan | Data tersimpan di LocalStorage |
-| Siklus waktu | Langit berganti pagi, siang, sore, malam, dengan bulan dan bintang parallax |
-| Audio | Musik latar dengan crossfade dan efek suara, memakai Web Audio |
+| Responsive controls | Variable-height jump, double jump, jump buffer, slide, and fast fall |
+| Procedural obstacles | Patterns are generated from the jump physics, so every layout is always passable |
+| Power-ups | Helmet (shield), Coffee (coin magnet), Key (summons the UNNES Shuttle), Laser Pen (auto-aim) |
+| Eduwisata Airplane | A flying stage with 3 lives, thunderclouds, eagles, and laser-firing drones |
+| Boss: Prof. Damar | Difficulty rises with every encounter, plus a flash drive *counter-attack* mechanic |
+| Shop and upgrades | Buy characters and upgrade power-up durations (levels 1-5) |
+| Daily challenges | 3 challenges per day using a seeded random generator, identical for every player |
+| Stats and saves | Progress is stored in LocalStorage |
+| Day/night cycle | The sky changes between morning, noon, evening, and night, with parallax moon and stars |
+| Audio | Background music with crossfades and sound effects, built on the Web Audio API |
 
-## Screenshot
+## Screenshots
 
-| Menu utama | Gameplay |
+| Main menu | Gameplay |
 |---|---|
-| ![Menu utama](docs/screenshots/menu-utama.webp) | ![Gameplay](docs/screenshots/gameplay.webp) |
-| **Boss: Prof. Damar** | **Shuttle UNNES** |
-| ![Boss](docs/screenshots/boss-gameplay.webp) | ![Shuttle](docs/screenshots/shuttle-gameplay.webp) |
-| **Pesawat Eduwisata** | **Tampilan di HP** |
-| ![Pesawat](docs/screenshots/eduwisata-gameplay.webp) | ![HP](docs/screenshots/hp-gameplay.webp) |
+| ![Main menu](docs/screenshots/menu-utama.webp) | ![Gameplay](docs/screenshots/gameplay.webp) |
+| **Boss: Prof. Damar** | **UNNES Shuttle** |
+| ![Boss fight](docs/screenshots/boss-gameplay.webp) | ![Shuttle](docs/screenshots/shuttle-gameplay.webp) |
+| **Eduwisata Airplane** | **On mobile** |
+| ![Airplane stage](docs/screenshots/eduwisata-gameplay.webp) | ![Mobile](docs/screenshots/hp-gameplay.webp) |
 
-## Cara Menjalankan
+## Getting Started
 
-**Main online (GitHub Pages):** setelah Pages diaktifkan, game tersedia di
+**Play online (GitHub Pages):** once Pages is enabled, the game is available at
 `https://adityaregas09.github.io/webgame-project-rega/`
 
-**Jalankan di komputer sendiri:**
+**Run locally:**
 
 ```bash
 git clone https://github.com/adityaregas09/webgame-project-rega.git
 cd webgame-project-rega
 ```
 
-Lalu pilih salah satu:
+Then choose one of the following:
 
-1. Klik dua kali `index.html` (paling mudah), atau
-2. Buka folder di VS Code, pasang ekstensi **Live Server**, lalu *Open with Live Server* (disarankan, audio lebih lancar), atau
-3. Jalankan server sederhana: `python -m http.server 8000`, lalu buka `http://localhost:8000`
+1. Double-click `index.html` (easiest), or
+2. Open the folder in VS Code, install the **Live Server** extension, and choose *Open with Live Server*
+   (recommended, audio plays more smoothly), or
+3. Start a simple server with `python -m http.server 8000` and open `http://localhost:8000`
 
-**Di HP:** jalankan server di laptop, lalu buka `http://IP-LAPTOP:PORT` dari HP yang terhubung ke Wi-Fi yang sama.
+**On a phone:** run a server on your laptop, then open `http://YOUR-LAPTOP-IP:PORT` from a phone on the same Wi-Fi network.
 
-## Kontrol
+## Controls
 
-| Aksi | Keyboard | Mouse / Sentuh |
+| Action | Keyboard | Mouse / Touch |
 |---|---|---|
-| Lompat | Spasi / W / Panah Atas (tahan = lebih tinggi) | Klik / tap |
-| Double jump | Tekan lompat lagi di udara | Tap lagi |
-| Slide | S / Panah Bawah | Swipe ke bawah |
-| Panggil Shuttle | Q / Shift | Tap ikon kunci |
-| Pause | P / Esc | Tombol pause |
-| Mute / Layar penuh | M / F | Tombol di layar |
+| Jump | Space / W / Up Arrow (hold = higher) | Click / tap |
+| Double jump | Press jump again in the air | Tap again |
+| Slide | S / Down Arrow | Swipe down |
+| Summon Shuttle | Q / Shift | Tap the key icon |
+| Pause | P / Esc | Pause button |
+| Mute / Fullscreen | M / F | On-screen buttons |
 
-Daftar kontrol lengkap ada di [dokumentasi](docs/DOKUMENTASI.md#3-kontrol).
+The full list of controls is in the [documentation](docs/DOCUMENTATION.md#3-controls).
 
-## Teknologi
+## Tech Stack
 
-- **HTML5 Canvas** untuk seluruh rendering, termasuk antarmuka
-- **JavaScript ES6 murni**, tanpa framework dan tanpa ES module (jalan langsung dari `file://`)
-- **Game loop** berbasis `requestAnimationFrame` dengan *delta time*
-- **State machine** untuk karakter, boss, dan alur layar
-- **Optimasi:** latar parallax di-render ke canvas *offscreen* sekali saja, objek di luar layar langsung dibuang
-- **Web Audio API** dengan cadangan HTMLAudio, serta **LocalStorage** untuk penyimpanan
+- **HTML5 Canvas** for all rendering, including the user interface
+- **Vanilla ES6 JavaScript**, with no framework and no ES modules (runs directly from `file://`)
+- **Game loop** based on `requestAnimationFrame` with delta time
+- **State machines** for the player, the boss, and screen flow
+- **Optimization:** parallax backgrounds are rendered once to an offscreen canvas, and off-screen objects are removed immediately
+- **Web Audio API** with an HTMLAudio fallback, and **LocalStorage** for persistence
 
-## Struktur Proyek
+## Project Structure
 
 ```
 webgame-project-rega/
 ├── index.html
 ├── css/style.css
-├── js/               # kode game (config, player, obstacle, boss, ui, main, dll.)
+├── js/               # game code (config, player, obstacle, boss, ui, main, etc.)
 ├── assets/
-│   ├── sprites/      # karakter, rintangan, item, efek
-│   ├── images/       # latar, ikon, poster
-│   ├── audio/        # musik latar dan efek suara
+│   ├── sprites/      # characters, obstacles, items, effects
+│   ├── images/       # backgrounds, icons, poster
+│   ├── audio/        # music and sound effects
 │   └── fonts/        # Press Start 2P
 └── docs/
-    ├── DOKUMENTASI.md   # dokumentasi teknis lengkap
-    ├── CREDITS.md       # sumber dan lisensi aset
+    ├── DOCUMENTATION.md   # full technical documentation
+    ├── CREDITS.md         # asset sources and licenses
     └── screenshots/
 ```
 
-Penjelasan tiap modul, rumus kecepatan, mekanisme boss, dan proses pengembangan per sprint ada di
-**[docs/DOKUMENTASI.md](docs/DOKUMENTASI.md)**.
+A description of every module, the speed formula, the boss mechanics, and the sprint-by-sprint development
+process is in **[docs/DOCUMENTATION.md](docs/DOCUMENTATION.md)**.
 
-## Pengembang
+## Author
 
-**Aditya Rega Safi'i**, mahasiswa Teknik Komputer, Universitas Negeri Semarang.
+**Aditya Rega Safi'i**, Computer Engineering student at Universitas Negeri Semarang.
 GitHub: [@adityaregas09](https://github.com/adityaregas09)
 
-Pengembangan dibantu oleh Claude (Anthropic) dan Antigravity (Google) sebagai asisten pemrograman,
-serta Gemini (Google) untuk pembuatan sebagian aset gambar. Konsep dan keputusan desain ditentukan oleh pengembang.
+Development was assisted by Claude (Anthropic) and Antigravity (Google) as programming assistants, and by Gemini
+(Google) for part of the image assets. The concept and design decisions were made by the author.
 
-## Lisensi
+## License
 
-- **Kode program** (`index.html`, `css/`, `js/`) dilisensikan di bawah [MIT License](LICENSE).
-- **Aset** (gambar, audio, font di folder `assets/`) **tidak tercakup** oleh lisensi MIT dan mengikuti lisensi
-  masing-masing sumbernya. Rinciannya ada di [docs/CREDITS.md](docs/CREDITS.md).
+- **Source code** (`index.html`, `css/`, `js/`) is released under the [MIT License](LICENSE).
+- **Assets** (images, audio, and fonts in `assets/`) are **not covered** by the MIT license and remain under the
+  licenses of their respective sources. Details are in [docs/CREDITS.md](docs/CREDITS.md).
 
-> Proyek ini dibuat untuk keperluan belajar dan portofolio. Nama dan elemen visual UNNES dipakai sebagai tema,
-> dan proyek ini **tidak berafiliasi resmi** dengan Universitas Negeri Semarang.
+> This project was made for learning and portfolio purposes. The name and visual elements of UNNES are used as a
+> theme, and this project is **not officially affiliated** with Universitas Negeri Semarang.
