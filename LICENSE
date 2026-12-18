@@ -19,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-Catatan / Note: lisensi di atas hanya berlaku untuk kode program (index.html,
-css/, js/). Aset di folder assets/ (gambar, audio, font) mengikuti lisensi
-masing-masing sumber; lihat docs/CREDITS.md.
-This license covers source code only. Files in assets/ remain under their
-respective licenses; see docs/CREDITS.md.
