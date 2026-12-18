@@ -113,7 +113,6 @@ webgame-project-rega/
 │   └── fonts/        # Press Start 2P
 └── docs/
     ├── DOCUMENTATION.md   # full technical documentation
-    ├── CREDITS.md         # asset sources and licenses
     └── screenshots/
 ```
 
